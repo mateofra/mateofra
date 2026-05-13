@@ -25,7 +25,7 @@ Soy un estudiante de 4º año en la Universidad de Santiago de Compostela.
 
 ### Formación e intereses
 - **Grado en Inteligencia Artificial** - USC (2022-2026)
-- Interés profundo en **Web Semántica (SPARQL, Ontologías)** y sistemas escalables.
+- Interés en **Web Semántica (SPARQL, Ontologías)** y sistemas escalables.
 - Idiomas: Castellano (Nativo), Galego (Nativo), English (B2).
 
 ---
