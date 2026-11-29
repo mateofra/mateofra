@@ -1,14 +1,9 @@
 # Hola, soy Mateo Fraguas Abal
 ### Estudiante de Grado en Inteligencia Artificial | USC
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mateofraguas-148b352a1)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mateofraguas)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)][def]
 [![Pontevedra](https://img.shields.io/badge/Pontevedra-Galicia-blue?style=for-the-badge&logo=map-pin&logoColor=white)](https://www.google.com/maps/search/Pontevedra)
-
----
-
-### Sobre mí
-Soy un estudiante de 4º año en la Universidad de Santiago de Compostela.
 
 ---
 
@@ -32,9 +27,17 @@ Soy un estudiante de 4º año en la Universidad de Santiago de Compostela.
 
 ### Contacto
 
-¡Hablemos por [LinkedIn](https://linkedin.com/in/mateofraguas-148b352a1) o envíame un [Email][def]!
+¡Hablemos por [LinkedIn](https://linkedin.com/in/mateofraguas) o envíame un [Email][def]!
 
 ---
+
+<a href="https://placefile.cnrad.workers.dev/u/mateofra/tap">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://placefile.cnrad.workers.dev/u/mteofra/canvas.svg?theme=dark">
+    <img ismap src="https://placefile.cnrad.workers.dev/u/mateofra/canvas.svg?theme=light" width="846" alt="Dibuja pixel a pixel">
+  </picture>
+</a>
+
 *Generated with ❤️ by Mateo's AI assistant.*
 
 
